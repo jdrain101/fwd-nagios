@@ -19,6 +19,7 @@ get_intent_checks() / get_intent_check_result() — assurance checks
 NagiosForwardIntegration — a combined workflow layer:
 
 diagnose_host_down() — when Nagios flags a host down, automatically runs a Forward Networks path search from that host's management IP to surface the root cause
+
 get_compliance_summary() — aggregates Forward intent check pass/fail with Nagios system health
 
 Setup: configure via environment variables (NAGIOS_BASE_URL, FWD_BASE_URL, etc.) or pass values directly into the config dataclasses.
